@@ -13,7 +13,7 @@ An Anki desktop add-on that replaces the small Again / Hard / Good / Easy button
 
 ## Install
 
-1. Download `Big_Answer_Buttons.ankiaddon` from the [Releases](../../releases) page, or zip `__init__.py` and `manifest.json` yourself and rename the zip to `.ankiaddon`.
+1. Download [`Big_Answer_Buttons.ankiaddon`](Big_Answer_Buttons.ankiaddon) from this repo (click it, then the download button). Or zip `__init__.py` and `manifest.json` yourself and rename the zip to `.ankiaddon`.
 2. In Anki: **Tools › Add-ons › Install from file…** and choose the file.
 3. Restart Anki.
 
